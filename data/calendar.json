@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:32:58.715479+00:00",
+ "updated": "2026-12-03T07:23:23.691699+00:00",
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
  "events": [
   {
@@ -751,7 +751,7 @@
    "country": "USD",
    "date": "2026-12-03T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B"
   },
   {

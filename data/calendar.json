@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:07:58.217413+00:00",
+ "updated": "2026-12-23T13:50:31.669068+00:00",
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
  "events": [
   {
@@ -171,14 +171,6 @@
    "previous": "1.8%"
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-23T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%"
-  },
-  {
    "title": "UBS Economic Expectations",
    "country": "CHF",
    "date": "2026-12-23T04:00:00-05:00",
@@ -251,6 +243,14 @@
    "previous": "0.3%"
   },
   {
+   "title": "Unemployment Claims",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "190K",
+   "previous": "181K"
+  },
+  {
    "title": "New Home Sales",
    "country": "USD",
    "date": "2026-12-23T10:00:00-05:00",
@@ -299,20 +299,20 @@
    "previous": ""
   },
   {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-24T02:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%"
+  },
+  {
    "title": "German Bank Holiday",
    "country": "EUR",
    "date": "2026-12-24T02:02:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
-  },
-  {
-   "title": "Unemployment Claims",
-   "country": "USD",
-   "date": "2026-12-24T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "190K",
-   "previous": "181K"
   },
   {
    "title": "Bank Holiday",
